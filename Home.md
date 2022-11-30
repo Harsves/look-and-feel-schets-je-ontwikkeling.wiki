@@ -1,0 +1,1 @@
+Ik heb van mijn praatplaat een bordspel gemaakt
